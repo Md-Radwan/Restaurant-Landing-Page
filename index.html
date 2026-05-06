@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind Project</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css"/>
+  </head>
+  <body>
+    <!--Navbar part-->
+    <nav class="sm:absolute sm:w-[100%] lg:bg-[#000000]">
+      <div class="container sm:p-5 lg:p-0 flex justify-between items-center">
+        <div class="sm:mx-auto sm:mt-7.5 lg:ml-0">
+          <img src="./image/Logo.png" alt="" />
+        </div>
+        <div class="sm:hidden lg:block lg:mr-[470px]">
+          <ul class="flex gap-6">
+            <li>
+              <a href="#">Welcome</a>
+            </li>
+            <li>
+              <a href="#">Our Menu</a>
+            </li>
+            <li>
+              <a href="#">Franchise</a>
+            </li>
+            <li>
+              <a href="#">Contact</a>
+            </li>
+          </ul>
+        </div>
+        <div class="lg:flex gap-7 sm:hidden block">
+          <img
+            src="./image/Cart icon.svg"
+            class="w-9 h-9 cursor-pointer"
+            alt=""
+          />
+          <img
+            src="./image/Search Icon.svg "
+            class="w-9 h-9 cursor-pointer"
+            alt=""
+          />
+        </div>
+      </div>
+      <div class="container sm:p-5 lg:p-0 flex justify-between pt-2.5 lg:hidden">
+        <img src="./image/burger horizontal icon.png" alt="">
+        <img src="./image/Cart icon.svg" alt="">
+      </div>
+    </nav>
+    <!--Navbar Part-->
+
+    <!--Banner Part-->
+    <section
+      class="w-full lg:h-[810px] h-[600px] bg-[url(../image/Background.png)] bg-center bg-no-repeat bg-cover"
+    >
+      <div class="container sm:p-5 lg:p-0">
+        <div class="w-[652px] h-[466px] lg:pt-[172px] sm:mt-62 lg:mt-0">
+          <h1><span>Welcome!</span> We Made Delicious Food for You</h1>
+          <p class="w-[510px] h-[60px] pt-[10px] sm:hidden lg:block">
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            industry.
+          </p>
+          <p class="lg:hidden sm:block sm:w-[70%] sm:h-auto">
+            Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever.
+          </p>
+          <button class="btn mt-10">Order Online</button>
+        </div>
+      </div>
+    </section>
+    <!--Banner Part-->
+
+    <!--Video Part-->
+    <section class="lg:mt-[150px] mt-[80px]">
+      <div class="container sm:p-5 lg:p-0">
+        <div class="lg:w-[820px] lg:h-[146px] sm:w-auto sm:h-auto m-auto text-center">
+          <h2>Why We are Best Food Maker</h2>
+          <p class="pt-4 hidden lg:block">
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            industry. Lorem scrambled it to make a type specimen book.
+          </p>
+          <p class="lg:hidden block text-[17px] w-[80%] mx-auto mt-4.5">
+            Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever.
+          </p>
+        </div>
+        <div class="mt-[70px] lg:flex lg:justify-evenly grid lg:grid-cols-2 sm:grid-cols-1 sm:gap-14">
+          <div class="w-[513px] h-[430px]">
+            <p class="sm:text-center lg:text-left ">
+              It is a long established fact that a reader will be distracted
+              layout. The point of using Lorem Ipsum is that it has a
+              more-or-less normal distribution of letters, as opposed to using
+              English. Many desktop publishing packages and web page editors now
+              use Lorem Ipsum as their default model text, and a search for
+              'lorem ipsum' will uncover many web sites still in their infancy.
+              Various versions have evolved over the years, sometimes by
+              accident, sometimes on purpose It is a long established fact that
+              a reader will be distracted by the readable content of a page when
+              looking at its layout. The normal distribution of letters, as
+              opposed to using 'Content Many desktop publishing packages and web
+              page editors search for 'lorem ipsum' will uncover many web sites
+              still in humour and the like.
+              <span class="font-bold inline">Read More</span>
+            </p>
+          </div>
+          <div class="video">
+            <div class="play_button">
+              <img src="./image/Play_button.png" class="play_image" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Video Part-->
+
+    <!--Menu Part-->
+    <section class="lg:mt-[150px] sm:mt-[85px]">
+      <div class="container sm:p-5 lg:p-0">
+        <div>
+          <h2 class="text-center font-semibold">Our Best & Delicious Menu</h2>
+          <ul class="menu_list flex gap-10 lg:justify-between pt-10 lg:pb-20 pb-4 overflow-x-scroll lg:overflow-x-hidden">
+            <li class="all">
+              <a href="#">All</a>
+            </li>
+            <li>
+              <a href="#">Bread</a>
+            </li>
+            <li>
+              <a href="#">Chiffon & Rolls</a>
+            </li>
+            <li>
+              <a href="#">Donut</a>
+            </li>
+            <li>
+              <a href="#">Pastry & Danish</a>
+            </li>
+            <li>
+              <a href="#">Cakes</a>
+            </li>
+            <li>
+              <a href="#">Cookies</a>
+            </li>
+          </ul>
+        </div>
+        <div class="lg:flex justify-evenly grid sm:grid-cols-1 gap-7.5 mt-10">
+          <div class="menu_box ">
+            <img src="./image/Menu_img_1.png" alt="" />
+            <h5 class="mt-5">Naan Burger</h5>
+            <p class="my-2.5">
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry.
+            </p>
+            <div class="flex justify-between items-center">
+              <div class="flex items-center">
+                <i class="fa-solid fa-dollar-sign"></i>
+                <h5>1.85</h5>
+              </div>
+              <div>
+                <img
+                  src="./image/Menu_cart_icon.png"
+                  class="cursor-pointer"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+          <div class="menu_box">
+            <img src="./image/Menu_img_2.png" alt="" />
+            <h5 class="mt-5">Butter Chicken Taco</h5>
+            <p class="my-2.5">
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry.
+            </p>
+            <div class="flex justify-between items-center">
+              <div class="flex items-center">
+                <i class="fa-solid fa-dollar-sign"></i>
+                <h5>1.15</h5>
+              </div>
+              <div>
+                <img
+                  src="./image/Menu_cart_icon.png"
+                  class="cursor-pointer"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+          <div class="menu_box">
+            <img src="./image/Menu_img_3.png" alt="" />
+            <h5 class="mt-5">Chicken Burger</h5>
+            <p class="my-2.5">
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry.
+            </p>
+            <div class="flex justify-between items-center">
+              <div class="flex items-center">
+                <i class="fa-solid fa-dollar-sign"></i>
+                <h5>2.00</h5>
+              </div>
+              <div>
+                <img
+                  src="./image/Menu_cart_icon.png"
+                  class="cursor-pointer"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="lg:flex justify-evenly grid sm:grid-cols-1 gap-7.5 mt-10">
+          <div class="menu_box">
+            <img src="./image/Menu_img_4.png" alt="" />
+            <h5 class="mt-5">Cheese Chicken Naan</h5>
+            <p class="my-2.5">
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry.
+            </p>
+            <div class="flex justify-between items-center">
+              <div class="flex items-center">
+                <i class="fa-solid fa-dollar-sign"></i>
+                <h5>2.50</h5>
+              </div>
+              <div>
+                <img
+                  src="./image/Menu_cart_icon.png"
+                  class="cursor-pointer"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+          <div class="menu_box">
+            <img src="./image/Menu_img_5.png" alt="" />
+            <h5 class="mt-5">3 Layer Burger</h5>
+            <p class="my-2.5">
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry.
+            </p>
+            <div class="flex justify-between items-center">
+              <div class="flex items-center">
+                <i class="fa-solid fa-dollar-sign"></i>
+                <h5>4.99</h5>
+              </div>
+              <div>
+                <img
+                  src="./image/Menu_cart_icon.png"
+                  class="cursor-pointer"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+          <div class="menu_box">
+            <img src="./image/Menu_img_6.png" alt="" />
+            <h5 class="mt-5">Sandwich</h5>
+            <p class="my-2.5">
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry.
+            </p>
+            <div class="flex justify-between items-center">
+              <div class="flex items-center">
+                <i class="fa-solid fa-dollar-sign"></i>
+                <h5>2.80</h5>
+              </div>
+              <div>
+                <img
+                  src="./image/Menu_cart_icon.png"
+                  class="cursor-pointer"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mt-20 lg:px-[501px] flex justify-center sm:w-auto">
+          <button class="btn">See All</button>
+        </div>
+      </div>
+    </section>
+    <!--Menu Part-->
+
+    <!--Success Rate-->
+    <section class="lg:mt-[150px] sm:mt-[85px]">
+      <div class="container sm:p-5 lg:p-0">
+        <h3 class="text-center">We believe in making quality food</h3>
+        <div class="lg:flex justify-between mt-[60px] mb-[30px] grid grid-cols-1 gap-7.5">
+          <div class="text-center">
+            <h2 class="success_rate_number text-">2M+</h2>
+            <p>Happy Customers</p>
+          </div>
+          <div class="text-center">
+            <h2 class="success_rate_number">98%</h2>
+            <p>Customer Satisfaction</p>
+          </div>
+          <div class="text-center">
+            <h2 class="success_rate_number">20+</h2>
+            <p>Our Branches</p>
+          </div>
+          <div class="text-center">
+            <h2 class="success_rate_number">100+</h2>
+            <p>Total Employees</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Success Rate-->
+
+    <!--Description Part-->
+    <section class="lg:mt-[150px] sm:mt-[85px]">
+      <div class="container sm:p-5 lg:p-0">
+        <h4 class="lg:w-[508px] lg:h-[140px] text-center m-auto w-auto h-auto sm:text-[35px] leading-[46px]">
+          Start The Adventure Today And Become a Franchisee
+        </h4>
+        <p class="lg:w-[1200px] lg:h-[150px] text-center m-auto mt-5 mb-15 sm:w-auto sm:h-auto">
+          Lorem Ipsum is simply dummy text of the printing and typesetting
+          industry. Lorem Ipsum has been the industry's standard dummy text ever
+          since the 1500s, when an unknown printer took a galley of type and
+          scrambled it to make a type specimen book. It has survived not only
+          five centuries, but also the leap into electronic typesetting,
+          remaining essentially unchanged. It was popularised in the 1960s with
+          the release of Letraset sheets containing Lorem Ipsum passages, and
+          more recently with desktop publishing software like Aldus PageMaker
+          including versions of Lorem Ipsum.
+        </p>
+        <button class="btn lg:mx-[40%] ml-[20%]">Become a Franchisee</button>
+      </div>
+    </section>
+    <!--Description Part-->
+
+    <!--Client Review-->
+    <section class="lg:mt-[150px] sm:mt-[85px]">
+      <div class="container sm:p-5 lg:p-0">
+        <h4 class="text-center pb-17.5 text-[35px]">What Our Clients Are Saying</h4>
+        <div class="lg:flex justify-evenly grid grid-cols-1 gap-7.5">
+          <div class="client_box">
+            <div class="flex gap-3 items-center mt-7.5 ml-7.5 mb-5">
+              <img src="./image/Client_img_1.png" alt="" />
+              <div>
+                <h6>Michal Gun</h6>
+                <p class="client_name">Head of sales at Tesla</p>
+                <div class="flex mt-2">
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="ml-7.5 flex items-baseline">
+              <img src="./image/Client_icon.svg" alt="" />
+              <div class="w-[195px] h-[0px] border-1 border-[#474646]"></div>
+            </div>
+            <div>
+              <p class="w-87 h-42 pl-7.5 leading-7 text-[#bbbabb] mt-7.5">
+                There are many variatioof passages of Lorem Ipsum ava but the
+                majority If you are going to use a passage of Lorem Ipsum, you
+                need tasure there isn't anything embarrassinhidden in
+                believable.
+              </p>
+            </div>
+          </div>
+          <div class="client_box">
+            <div class="flex gap-3 items-center mt-7.5 ml-7.5 mb-5">
+              <img src="./image/Client_img_2.png" alt="" />
+              <div>
+                <h6>Aleena White</h6>
+                <p class="client_name">Accountant of Ozone</p>
+                <div class="flex mt-2">
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="ml-7.5 flex items-baseline">
+              <img src="./image/Client_icon.svg" alt="" />
+              <div class="w-[195px] h-[0px] border-1 border-[#474646]"></div>
+            </div>
+            <div>
+              <p class="w-87 h-42 pl-7.5 leading-7 text-[#bbbabb] mt-7.5">
+                There are many variatioof passages of Lorem Ipsum ava but the
+                majority If you are going to use a passage of Lorem Ipsum, you
+                need tasure there isn't anything embarrassinhidden in
+                believable.
+              </p>
+            </div>
+          </div>
+          <div class="client_box">
+            <div class="flex gap-3 items-center mt-7.5 ml-7.5 mb-5">
+              <img src="./image/Client_img_3.png" alt="" />
+              <div>
+                <h6>Cries Lee</h6>
+                <p class="client_name">CEO Of Montee</p>
+                <div class="flex mt-2">
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="ml-7.5 flex items-baseline">
+              <img src="./image/Client_icon.svg" alt="" />
+              <div class="w-[195px] h-[0px] border-1 border-[#474646]"></div>
+            </div>
+            <div>
+              <p class="w-87 h-42 pl-7.5 leading-7 text-[#bbbabb] mt-7.5">
+                There are many variatioof passages of Lorem Ipsum ava but the
+                majority If you are going to use a passage of Lorem Ipsum, you
+                need tasure there isn't anything embarrassinhidden in
+                believable.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="lg:flex justify-evenly mt-12 mb-[150px] grid grid-cols-1 gap-7.5">
+          <div class="client_box">
+            <div class="flex gap-3 items-center mt-7.5 ml-7.5 mb-5">
+              <img src="./image/Client_img_1.png" alt="" />
+              <div>
+                <h6>Michal Gun</h6>
+                <p class="client_name">Head of sales at Tesla</p>
+                <div class="flex mt-2">
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="ml-7.5 flex items-baseline">
+              <img src="./image/Client_icon.svg" alt=""/>
+              <div class="w-[195px] h-[0px] border-1 border-[#474646]"></div>
+            </div>
+            <div>
+              <p class="w-87 h-42 pl-7.5 leading-7 text-[#bbbabb] mt-7.5">
+                There are many variatioof passages of Lorem Ipsum ava but the
+                majority If you are going to use a passage of Lorem Ipsum, you
+                need tasure there isn't anything embarrassinhidden in
+                believable.
+              </p>
+            </div>
+          </div>
+          <div class="client_box">
+            <div class="flex gap-3 items-center mt-7.5 ml-7.5 mb-5">
+              <img src="./image/Client_img_2.png" alt="" />
+              <div>
+                <h6>Aleena White</h6>
+                <p class="client_name">Accountant of Ozone</p>
+                <div class="flex mt-2">
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="ml-7.5 flex items-baseline">
+              <img src="./image/Client_icon.svg" alt="" />
+              <div class="w-[195px] h-[0px] border-1 border-[#474646]"></div>
+            </div>
+            <div>
+              <p class="w-87 h-42 pl-7.5 leading-7 text-[#bbbabb] mt-7.5">
+                There are many variatioof passages of Lorem Ipsum ava but the
+                majority If you are going to use a passage of Lorem Ipsum, you
+                need tasure there isn't anything embarrassinhidden in
+                believable.
+              </p>
+            </div>
+          </div>
+          <div class="client_box">
+            <div class="flex gap-3 items-center mt-7.5 ml-7.5 mb-5">
+              <img src="./image/Client_img_3.png" alt="" />
+              <div>
+                <h6>Cries Lee</h6>
+                <p class="client_name">CEO Of Montee</p>
+                <div class="flex mt-2">
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                  <img src="./image/Star.svg" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="ml-7.5 flex items-baseline">
+              <img src="./image/Client_icon.svg" alt="" />
+              <div class="w-[195px] h-[0px] border-1 border-[#474646]"></div>
+            </div>
+            <div>
+              <p class="w-87 h-42 pl-7.5 leading-7 text-[#bbbabb] mt-7.5">
+                There are many variatioof passages of Lorem Ipsum ava but the
+                majority If you are going to use a passage of Lorem Ipsum, you
+                need tasure there isn't anything embarrassinhidden in
+                believable.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Client Review-->
+
+    <!--Support Part-->
+    <section class="bg-[#FFFFFF] text-[#000000]">
+      <div class="container sm:p-5 lg:p-0">
+        <div class="pb-20">
+          <h2 class="lg:text-[70px] leading-22.5 text-center pt-20 sm:font-bold">
+            For more Support
+          </h2>
+          <div class="lg:w-[748px] lg:h-[68px] w-auto h-auto m-auto lg:mt-12.5 lg:flex grid gap-5">
+            <div class="lg:w-[530px] lg:h-[68px] w-[300px] h-[50px] border-2 flex justify-center items-center rounded-[40px] m-auto">
+              <input
+              type="email"
+              class="lg:w-[430px] lg:h-[48px] w-auto h-auto "
+              id="email"
+              name="email"
+              placeholder="Enter Email"/>
+            </div>
+            <div class="sm:m-auto sm:w-[300px] sm:h-[50px] lg:w-[230px] lg:h-[68px] ">
+              <button class="btn bg-[#000000] text-[#FFFFFF] w-[100%]">Subscribe</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Support Part-->
+
+    <!--Location Part-->
+    <section class="lg:my-[150px] sm:mt-[85px]">
+      <div class="container sm:p-5 lg:p-0 lg:flex justify-between items-center grid grid-cols-1 gap-16 lg:gap-0">
+        <div class="lg:w-[542px] lg:h-[384px] w-auto h-auto">
+          <h4 class="font-bold text-[33px] w-[60%] m-auto lg:ml-0">Our Restaurants. Where to Find Us?</h4>
+          <p class="pt-4 pb-17.5 w-[80%] lg:w-auto m-auto lg:ml-0">Want to have a superb meal in an exceptional setting with family, friends or work colleagues, here are the addresses of our restaurants.</p>
+          <div class="w-[100%] flex justify-center lg:justify-start">
+            <button class="btn">Find The Nearest Cheffest</button>
+          </div>
+        </div>
+        <div>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14601.583155534956!2d90.36936900000002!3d23.804521000000005!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c1f2a4049aeb%3A0xcffebf50a8b322f!2sCreative%20IT%20Institute%2C%20Mirpur%20Campus!5e0!3m2!1sen!2sbd!4v1747539339612!5m2!1sen!2sbd" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="rounded-[12px] lg:w-[600px] lg:h-[450px] w-[450px] h-[400px] mx-auto"></iframe>
+        </div>
+      </div>
+    </section>
+    <!--Location Part-->
+    
+    <section class="bg-[#191919]">
+      <div class="container sm:p-5 lg:p-0">
+        <div class="lg:flex lg:justify-between pt-20 pb-[100px] grid grid-cols-1 gap-20 ml-10 lg:ml-0">
+          <div class="footer">
+            <h5 class="footer_heading">Our Products</h5>
+            <ul class="mt-7.5">
+              <li>
+                <a href="#">Our menus</a>
+              </li>
+              <li>
+                <a href="#">Our burgers</a>
+              </li>
+              <li>
+                <a href="#">Our times sides</a>
+              </li>
+              <li>
+                <a href="#">Our naandwiches</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer">
+            <h5 class="footer_heading">legal information</h5>
+            <ul class="mt-7.5">
+              <li>
+                <a href="#">Legal Notice</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer">
+            <h5 class="footer_heading">Contact us</h5>
+            <ul class="mt-7.5">
+              <li>
+                <a href="#">Contacts</a>
+              </li>
+              <li>
+                <a href="#">Our addresses</a>
+              </li>
+              <li>
+                <a href="#">Become a Times Square franchisee</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer">
+            <h5 class="footer_heading">We accept</h5>
+            <ul class="mt-7.5">
+              <li>
+                <a href="#" class="flex gap-5">
+                  <img src="./image/Mastercard.png" alt="">
+                  <img src="./image/Visa.png" alt="">
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <img src="./image/American_Exprees.png" alt="">
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="lg:w-[1536px] h-[0px] w-auto border-1 border-[#474646]"></div>
+        <div class="lg:flex lg:justify-between mt-7 pb-20 grid grid-cols-1 gap-7.5">
+          <div class="flex justify-center gap-5">
+            <i class="fa-brands fa-facebook text-[30px] cursor-pointer"></i>
+            <i class="fa-brands fa-twitter text-[30px] cursor-pointer"></i>
+            <img src="./image/Icon.svg" class="cursor-pointer" alt="">
+            <i class="fa-brands fa-linkedin text-[30px] cursor-pointer"></i>
+          </div>
+          <div class="flex justify-center">
+            <p>© 2024 Nayef All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
